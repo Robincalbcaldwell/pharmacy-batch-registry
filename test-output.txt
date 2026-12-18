@@ -1,0 +1,35 @@
+﻿npm notice run hardhat --config hardhat.config.cjs test
+
+
+  PracticeRegistry
+    √ sets the deployer as owner (1803ms)
+    √ adds an issuer and emits IssuerAdded (94ms)
+    √ reverts addIssuer for a non-owner (106ms)
+    √ reverts addIssuer for the zero address (170ms)
+    √ reverts addIssuer for an existing issuer (77ms)
+    √ removes an issuer and emits IssuerRemoved (82ms)
+    √ reverts removeIssuer for a non-owner (75ms)
+    √ reverts removeIssuer for the zero address (68ms)
+    √ reverts removeIssuer for an unknown issuer (65ms)
+    √ registers a pharmacy batch and emits BatchRegistered (176ms)
+    √ reverts registerBatch for a non-issuer (71ms)
+    √ reverts registerBatch for a zero batch ID (88ms)
+    √ reverts registerBatch for an empty medicine name (50ms)
+    √ reverts registerBatch for an empty manufacturer (44ms)
+    √ reverts registerBatch for a past expiry date (60ms)
+    √ reverts registerBatch for a duplicate batch (66ms)
+    √ verifies an active, unexpired batch (67ms)
+    √ returns false for an expired batch (61ms)
+    √ reverts verifyBatch for an unknown batch (51ms)
+    √ reverts getBatch for an unknown batch (66ms)
+    √ revokes a batch and emits BatchRevoked (237ms)
+    √ reverts revokeBatch for a non-issuer (76ms)
+    √ reverts revokeBatch for an unknown batch (64ms)
+    √ reverts revokeBatch when another issuer is not the batch issuer (80ms)
+    √ reverts revokeBatch for an already revoked batch (98ms)
+    √ returns false for an unregistered issuer (57ms)
+    √ returns zero batches before registration (44ms)
+
+
+  27 passing (4s)
+

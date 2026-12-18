@@ -1,0 +1,16 @@
+{
+  "name": "pharmacy-batch-registry",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat --config hardhat.config.cjs compile",
+    "test": "hardhat --config hardhat.config.cjs test",
+    "coverage": "hardhat --config hardhat.config.cjs coverage"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "5.0.0",
+    "hardhat": "2.28.0",
+    "solidity-coverage": "0.8.17",
+    "typescript": "5.9.3"
+  }
+}
